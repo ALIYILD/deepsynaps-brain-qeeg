@@ -1,0 +1,80 @@
+================================================================================
+EEG ANALYSIS REPORT
+================================================================================
+Generated: 2025-10-24 12:29:52
+================================================================================
+
+BASIC INFORMATION
+--------------------------------------------------------------------------------
+File: demo_sample_eeg_raw.fif
+Number of Channels: 10
+Sampling Rate: 1000.0 Hz
+Duration: 10.00 seconds
+Total Samples: 10000
+Highpass Filter: 0.0 Hz
+Lowpass Filter: 500.0 Hz
+
+Channels (10):
+   1. Fp1
+   2. Fp2
+   3. F3
+   4. F4
+   5. C3
+   6. C4
+   7. P3
+   8. P4
+   9. O1
+  10. O2
+
+
+SIGNAL QUALITY ASSESSMENT
+--------------------------------------------------------------------------------
+Overall SNR: 10.10 dB
+Data Completeness: 100.00%
+Good Channels: 10 / 10
+Bad Channels: 0
+Channel Quality Ratio: 100.00%
+
+
+ARTIFACT DETECTION
+--------------------------------------------------------------------------------
+High Amplitude Channels: 0
+
+Flat Channels: 0
+
+High-Frequency Noise Channels: 0
+
+
+CHANNEL STATISTICS SUMMARY
+--------------------------------------------------------------------------------
+Mean Statistics Across All Channels:
+  mean: mean=-1.098655e-08, std=5.678041e-08
+  std: mean=4.631388e-05, std=3.713750e-06
+  variance: mean=2.157389e-09, std=3.518379e-10
+  min: mean=-1.104937e-04, std=7.725807e-06
+  max: mean=1.103941e-04, std=8.475627e-06
+  median: mean=-1.974609e-08, std=3.751970e-07
+  range: mean=2.208877e-04, std=1.560466e-05
+  skewness: mean=1.126656e-03, std=8.016646e-03
+  kurtosis: mean=-9.342168e-01, std=1.054055e-01
+  rms: mean=4.631392e-05, std=3.713723e-06
+  zero_crossings: mean=8.073000e+02, std=4.536325e+02
+
+
+FREQUENCY BAND ANALYSIS
+--------------------------------------------------------------------------------
+Average Power Across All Channels:
+  Delta (Delta_power): mean=2.365573e-13, std=7.650588e-14
+    Relative: 0.01%
+  Theta (Theta_power): mean=9.089106e-11, std=8.974496e-11
+    Relative: 1.83%
+  Alpha (Alpha_power): mean=2.559076e-10, std=1.741445e-12
+    Relative: 5.93%
+  Beta (Beta_power): mean=2.669227e-11, std=2.859193e-13
+    Relative: 0.62%
+  Gamma (Gamma_power): mean=1.987564e-13, std=1.000255e-14
+    Relative: 0.00%
+
+================================================================================
+END OF REPORT
+================================================================================
